@@ -254,7 +254,7 @@ class FinalReportManager {
               2026년 야생 멧돼지 미끼 유형별 실증 및 기호도조사 최종 결과
             </h2>
             <div class="sheet-subtitle">
-              공주 C지점(문금리 142-5) 테스트 미끼 4종 + 대조군 2종(총 6종) 현장 실증 완료 • 옥수수콘 젤리(Type B) & 대조군 고형사료 섭취율 100% 최고 실증
+              공주 C지점(문금리 142-5) 시험 1~4(총 139개) 현장 실증 완료 • CJ(옥수수콘 젤리) 24/24(100%) & CGM(발효옥수수 젤라틴) 48/48(100%) 전량 섭취
             </div>
             <div class="sheet-meta">
               <span><b>보고일자:</b> 2026년 11월 (10/17 ~ 10/31 실증 완료)</span>
@@ -280,7 +280,7 @@ class FinalReportManager {
           </div>
           <div class="summary-kpi-item">
             <span class="lbl">최고 섭취율 제형</span>
-            <span class="val" style="color: #38bdf8;">B젤리 & 고형사료 <small>(100% 완식)</small></span>
+            <span class="val" style="color: #38bdf8;">CJ & CGM <small>(72개 100% 완식)</small></span>
           </div>
         </div>
 
@@ -364,20 +364,17 @@ class FinalReportManager {
               <td class="text-center font-bold" style="color: #34d399;">Step 3 (실증 완료)</td>
               <td class="text-center font-bold">10.17 ~ 10.31<br><small style="color: #38bdf8;">15일 집중 실증 완료</small></td>
               <td>
-                <b>공주 C지점(문금리 142-5) 「미끼 유형별 실증 및 기호도조사」 6종 종합 실증 완료</b><br>
-                • <b>10/17 1차 설치(50개)</b>: 테스트 미끼 4종(A·B·C·D) 및 대조군 ① 기존 미끼틀 각 10개 그리드 배치<br>
-                • <b>10/20 1차 실측</b>: <b>미끼B(옥수수콘 젤리) 10개 전량 완식 (100.0%, 1위)</b>, 미끼C 3개(30.0%), A·D·틀 각 1개(10.0%)<br>
-                • <b>10/23 2차 추가설치(21개)</b>: 기존 미끼틀 9개, 옥수수콘(B) 4개(지표 3, 매립 1), 고형사료 8개(지표 6, 매립 2) 투입<br>
-                • <b>10/23 밤 ~ 25 새벽 오소리 완식 확인</b>: 오소리 2마리가 연속 출현(9건 영상 등)하여 2차 투입분을 완식하는 것을 영상 판독으로 확인<br>
-                • <b>10/25 3차 추가설치(10개)</b>: 오소리 완식 확인 후 고형사료 10개(지표 5+매립 5) 및 미끼틀 사료 보충 진행<br>
-                • <b>10/26 완식 개시</b>: 오소리 3건 및 멧돼지 1마리 5건(20:57 섭취 반응, 22:25 통과) 출현으로 지표 고형사료 완식 시작<br>
-                • <b>10/27 새벽 03:24 멧돼지 7마리 대군집 출현</b>: 지표 및 5~10cm 매립 고형사료 10개 <b>100% 주둥이 굴토 전량 완식</b>, 기존 미끼틀 <b>0% 완전 외면(기피)</b><br>
-                • <b>10/31 실증 종료</b>: 오소리 1마리 멧돼지 굴토 자리 앞발 토양 굴착(Dig) 9건 포착, 10/31 모니터링 성공적 완료
+                <b>공주 C지점(문금리 산 142-5) 「미끼 유형별 실증 및 기호도조사」 시험 1~4 (총 139개) 실증 완료</b><br>
+                • <b>시험 1 (10/17, 60개)</b>: CW·CJ·CJN·PJ·CGM·Control 각 10개(표면매립) ➔ 10/20 실측 26개 섭취(43.3%, CJ·CGM 100%, CJN 30%, CW·PJ·Control 10%)<br>
+                • <b>시험 2 (10/22, 29개)</b>: CJ 10, CGM 10, Control 9(표면매립) ➔ 20개 섭취(69.0%, CJ·CGM 100%, Control 0%) / 10/22 02:26~02:41 멧돼지 1마리 탐색(영상 4건)<br>
+                • <b>시험 3 (10/23, 21개)</b>: CJ 4, CGM 8, Control 9(표면/완전매립) ➔ 12개 섭취(57.1%, CJ·CGM 100%, Control 0%) / 오소리 2마리 9건 연속 출현<br>
+                • <b>시험 4 (10/25, 29개)</b>: CGM 10(표면5/완전5), CGM 밀납코팅 10(표면5/완전5), Control 9 ➔ 20개 섭취(69.0%, CGM·밀납코팅 100%, Control 0%)<br>
+                • <b>10/26~27 집중 섭취</b>: 10/26 20:57 멧돼지 1마리 섭취, 10/27 03:24 멧돼지 최대 7마리 동시 섭취(매립분 파헤쳐 완식), 04:04 오소리 CGM 이동 섭취 1회
               </td>
               <td>
                 • 작업자: 권용태 (사무국장)<br>
-                • <b>핵심 결론</b>: <b>옥수수콘 젤리(Type B) & 대조군 고형사료 섭취율 100% 최고!</b><br>
-                • 실증 데이터: 독립 방문 30회 정합 (영상 71건, 멧돼지 17, 오소리 50, 고라니 4), 현장 사진 36장 증빙
+                • <b>누적 139개 중 78개 섭취(56.1%)</b>: <b>CJ(24/24)·CGM(48/48) 100%</b>, Control 3%(1/37)<br>
+                • 수기 판독: 영상 71건 ➔ <b>독립 방문 22회(30두·회)</b> [멧돼지 5회/11두·회, 오소리 16회/18두·회, 고라니 1회/1두·회]
               </td>
             </tr>
             <tr style="background: rgba(148, 163, 184, 0.05);">
@@ -464,43 +461,43 @@ class FinalReportManager {
         </div>
         <div style="background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.4); border-radius: 6px; padding: 8px 12px; margin-bottom: 12px; font-size: 0.72rem; color: #f1f5f9; display: flex; flex-direction: column; gap: 6px;">
           <div style="display: flex; justify-content: space-between; align-items: center;">
-            <b style="color: #34d399; font-size: 0.78rem;"><i class="fa-solid fa-square-poll-vertical"></i> ★ 공주 C지점(문금리 142-5) 「미끼 유형별 실증 및 기호도조사」 6종 최종 실측 섭취율 집계:</b>
-            <span style="background: #059669; color: #fff; font-weight: 800; font-size: 0.65rem; padding: 2px 8px; border-radius: 4px;">10/31 실증 완료</span>
+            <b style="color: #34d399; font-size: 0.78rem;"><i class="fa-solid fa-square-poll-vertical"></i> ★ 공주 C지점(문금리 산 142-5) 「미끼 유형별 실증 및 기호도조사」 시험 1~4 (총 139개) 누적 섭취율:</b>
+            <span style="background: #059669; color: #fff; font-weight: 800; font-size: 0.65rem; padding: 2px 8px; border-radius: 4px;">139개 중 78개 섭취 (56.1%)</span>
           </div>
           <div style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 2px;">
             <div style="background: rgba(56, 189, 248, 0.2); border: 1.5px solid #38bdf8; border-radius: 4px; padding: 4px; text-align: center;">
-              <div style="color: #38bdf8; font-weight: 800; font-size: 0.65rem;">🥇 Type B (옥수수콘 젤리)</div>
-              <div style="color: #38bdf8; font-size: 0.95rem; font-weight: 900;">100% 완식</div>
-              <div style="color: #34d399; font-size: 0.6rem; font-weight: 700;">기호도 1위 (1차·2차 완식)</div>
+              <div style="color: #38bdf8; font-weight: 800; font-size: 0.65rem;">🥇 CJ (옥수수콘 젤리)</div>
+              <div style="color: #38bdf8; font-size: 0.95rem; font-weight: 900;">100% (24/24)</div>
+              <div style="color: #34d399; font-size: 0.6rem; font-weight: 700;">매우 높음 (3회 전량 완식)</div>
             </div>
             <div style="background: rgba(251, 191, 36, 0.2); border: 1.5px solid #fbbf24; border-radius: 4px; padding: 4px; text-align: center;">
-              <div style="color: #fbbf24; font-weight: 800; font-size: 0.65rem;">🥇 대조군 ② (고형사료)</div>
-              <div style="color: #fbbf24; font-size: 0.95rem; font-weight: 900;">100% 완식</div>
-              <div style="color: #34d399; font-size: 0.6rem; font-weight: 700;">지표·5~10cm 매립 굴토 완식</div>
+              <div style="color: #fbbf24; font-weight: 800; font-size: 0.65rem;">🥇 CGM (발효옥수수 젤라틴)</div>
+              <div style="color: #fbbf24; font-size: 0.95rem; font-weight: 900;">100% (48/48)</div>
+              <div style="color: #34d399; font-size: 0.6rem; font-weight: 700;">매우 높음 (4회·매립·코팅 포함)</div>
             </div>
             <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; border-radius: 4px; padding: 4px; text-align: center;">
-              <div style="color: #34d399; font-weight: 700; font-size: 0.65rem;">Type C (밤모양 옥수수)</div>
-              <div style="color: #34d399; font-size: 0.95rem; font-weight: 900;">30.0%</div>
-              <div style="color: #94a3b8; font-size: 0.6rem;">2위 (고탄성 7개 보존)</div>
+              <div style="color: #34d399; font-weight: 700; font-size: 0.65rem;">CJN (밤 모양 젤리)</div>
+              <div style="color: #34d399; font-size: 0.95rem; font-weight: 900;">30% (3/10)</div>
+              <div style="color: #94a3b8; font-size: 0.6rem;">중간 (고탄성 7개 유지)</div>
             </div>
             <div style="background: rgba(245, 158, 11, 0.15); border: 1px solid #f59e0b; border-radius: 4px; padding: 4px; text-align: center;">
-              <div style="color: #fbbf24; font-weight: 700; font-size: 0.65rem;">Type A (밀랍 성형)</div>
-              <div style="color: #fbbf24; font-size: 0.95rem; font-weight: 900;">10.0%</div>
-              <div style="color: #94a3b8; font-size: 0.6rem;">방수 형태 완벽 유지</div>
+              <div style="color: #fbbf24; font-weight: 700; font-size: 0.65rem;">CW (밀랍 성형)</div>
+              <div style="color: #fbbf24; font-size: 0.95rem; font-weight: 900;">10% (1/10)</div>
+              <div style="color: #94a3b8; font-size: 0.6rem;">낮음 (방수 형태 유지)</div>
             </div>
             <div style="background: rgba(167, 139, 250, 0.15); border: 1px solid #a78bfa; border-radius: 4px; padding: 4px; text-align: center;">
-              <div style="color: #c084fc; font-weight: 700; font-size: 0.65rem;">Type D (과일 젤리바)</div>
-              <div style="color: #c084fc; font-size: 0.95rem; font-weight: 900;">10.0%</div>
-              <div style="color: #94a3b8; font-size: 0.6rem;">형태·과일향 지속 발산</div>
+              <div style="color: #c084fc; font-weight: 700; font-size: 0.65rem;">PJ (자두복숭아 바)</div>
+              <div style="color: #c084fc; font-size: 0.95rem; font-weight: 900;">10% (1/10)</div>
+              <div style="color: #94a3b8; font-size: 0.6rem;">낮음 (형태·과일향 유지)</div>
             </div>
             <div style="background: rgba(239, 68, 68, 0.15); border: 1px solid #ef4444; border-radius: 4px; padding: 4px; text-align: center;">
-              <div style="color: #f87171; font-weight: 700; font-size: 0.65rem;">대조군 ① (기존 미끼틀)</div>
-              <div style="color: #f87171; font-size: 0.95rem; font-weight: 900;">0.0%</div>
-              <div style="color: #fca5a5; font-size: 0.6rem; font-weight: 700;">대군집 7두 완전 외면(기피)</div>
+              <div style="color: #f87171; font-weight: 700; font-size: 0.65rem;">Control (기존 미끼틀)</div>
+              <div style="color: #f87171; font-size: 0.95rem; font-weight: 900;">3% (1/37)</div>
+              <div style="color: #fca5a5; font-size: 0.6rem; font-weight: 700;">낮음 (시험 2~4 전량 0%)</div>
             </div>
           </div>
           <div style="font-size: 0.67rem; color: #cbd5e1; margin-top: 3px; line-height: 1.4;">
-            ※ <b>핵심 결론</b>: 옥수수콘 젤리(Type B)와 대조군 고형사료의 섭취율이 100%로 가장 높았음. 10/23 2차 추가설치(미끼틀 9, B 4[매립 1], 고형사료 8[매립 2]) 후 오소리 완식 확인, 10/25 3차 추가설치(고형사료 10개[지표 5+매립 5]) 후 10/26 오소리·멧돼지 완식 개시, 10/27 새벽 멧돼지 7두 대군집이 지표 및 5~10cm 지중 매립 사료까지 주둥이 굴토로 100% 완식함. 반면 기존 미끼틀은 0.0%로 완전 외면되어 인공 미끼틀 폐기 및 지표·매립 살포 전환이 필수적임이 실증됨.
+            ※ <b>핵심 결론</b>: CJ(24개)와 CGM(48개, 밀납코팅 포함) 누적 72개 전량 섭취(100%)되었으며, 표면·완전매립(5~10cm)·밀납코팅 여부와 무관하게 100% 섭취됨. 반면 Control(기존 동물사료 미끼틀)은 누적 1/37(3%)로 효과가 낮았음. 영상 71건 수기 판별 결과 독립 방문 22회(30두·회: 멧돼지 5회·11두·회·최소 7마리, 오소리 16회·18두·회·최소 2마리[CGM 이동 섭취 1회], 고라니 1회·1두·회)로 정합됨.
           </div>
         </div>
 
